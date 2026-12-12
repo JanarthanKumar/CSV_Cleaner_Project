@@ -20,7 +20,8 @@ This tool ingests messy bank statements or generic CSV exports and outputs a per
 ## 💻 How to Run It Locally
 
 1. Clone this repository to your local machine:
-   ```bash   https://github.com/JanarthanKumar/CSV_Cleaner_Project
+   ```bash
+              https://github.com/JanarthanKumar/CSV_Cleaner_Project
       
  
 
