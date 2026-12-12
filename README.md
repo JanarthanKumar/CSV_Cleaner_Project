@@ -21,7 +21,7 @@ This tool ingests messy bank statements or generic CSV exports and outputs a per
 
 1. Clone this repository to your local machine:
    ```bash
-   git clone [https://github.com/yourusername/csv-matrix-cleaner.git](https://github.com/yourusername/csv-matrix-cleaner.git)
+  https://github.com/JanarthanKumar/CSV_Cleaner_Project
 
 Navigate into the project directory:cd csv-matrix-cleaner
 
