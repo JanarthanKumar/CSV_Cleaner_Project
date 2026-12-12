@@ -22,9 +22,6 @@ This tool ingests messy bank statements or generic CSV exports and outputs a per
 1. Clone this repository to your local machine:
    ```bash
               https://github.com/JanarthanKumar/CSV_Cleaner_Project
-      
- 
-
 Navigate into the project directory:cd csv-matrix-cleaner
 
 Install the required web framework:pip install -r requirements.txt
